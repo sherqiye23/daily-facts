@@ -2,12 +2,12 @@
 
 ## Today's Fact
 
-🍯 **Food**
+⛰️ **Geography**
 
-Honeybees must visit roughly 2 million flowers to produce one pound of honey.
+The Andes is the longest continental mountain range on Earth, stretching over 7,000 kilometers.
 
 ---
 
-Last updated: 28 November 2026, 06:23 (Baku Time)
+Last updated: 29 November 2026, 04:56 (Baku Time)
 
 This repository updates automatically every day using GitHub Actions.
