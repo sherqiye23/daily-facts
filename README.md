@@ -2,12 +2,12 @@
 
 ## Today's Fact
 
-⛰️ **Geography**
+🍃 **Plants**
 
-The Andes is the longest continental mountain range on Earth, stretching over 7,000 kilometers.
+Photosynthesis by land plants and ocean phytoplankton produces almost all of the oxygen we breathe.
 
 ---
 
-Last updated: 29 November 2026, 04:56 (Baku Time)
+Last updated: 30 November 2026, 05:42 (Baku Time)
 
 This repository updates automatically every day using GitHub Actions.
