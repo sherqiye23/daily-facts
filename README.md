@@ -2,12 +2,12 @@
 
 ## Today's Fact
 
-🪐 **Space**
+📍 **Geography**
 
-Saturn is so low in density that it would float if placed in a ocean large enough.
+The Equator passes through 13 countries across South America, Africa, and Asia.
 
 ---
 
-Last updated: 01 December 2026, 13:09 (Baku Time)
+Last updated: 02 December 2026, 19:52 (Baku Time)
 
 This repository updates automatically every day using GitHub Actions.
