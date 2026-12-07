@@ -2,12 +2,12 @@
 
 ## Today's Fact
 
-🌍 **Geography**
+🦚 **Animals**
 
-Africa is the only continent that spans across all four global hemispheres: North, South, East, and West.
+Only male peacocks possess colorful tail feathers; females are called peahens and have neutral tones.
 
 ---
 
-Last updated: 06 December 2026, 05:21 (Baku Time)
+Last updated: 07 December 2026, 05:37 (Baku Time)
 
 This repository updates automatically every day using GitHub Actions.
