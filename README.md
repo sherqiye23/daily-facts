@@ -2,12 +2,12 @@
 
 ## Today's Fact
 
-⛰️ **Nature**
+🏜️ **Nature**
 
-The Himalayan mountains grow higher by about 5 millimeters every year due to tectonic collision.
+Antarctica is technically classified as the world's largest desert because it receives so little precipitation.
 
 ---
 
-Last updated: 08 December 2026, 10:35 (Baku Time)
+Last updated: 09 December 2026, 08:26 (Baku Time)
 
 This repository updates automatically every day using GitHub Actions.
