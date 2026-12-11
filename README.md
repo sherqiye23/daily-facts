@@ -2,12 +2,12 @@
 
 ## Today's Fact
 
-🌿 **Plants**
+🌊 **Geography**
 
-Bamboo is one of the fastest-growing plants on Earth. Some species can grow nearly one meter in a single day.
+The Dead Sea is so salty that people float easily on its surface without sinking.
 
 ---
 
-Last updated: 10 December 2026, 12:39 (Baku Time)
+Last updated: 11 December 2026, 13:55 (Baku Time)
 
 This repository updates automatically every day using GitHub Actions.
