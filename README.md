@@ -2,12 +2,12 @@
 
 ## Today's Fact
 
-🌊 **Geography**
+🧪 **Science**
 
-The Dead Sea is so salty that people float easily on its surface without sinking.
+Gallium is a metal that remains solid at room temperature but melts in the palm of your hand.
 
 ---
 
-Last updated: 11 December 2026, 13:55 (Baku Time)
+Last updated: 12 December 2026, 14:21 (Baku Time)
 
 This repository updates automatically every day using GitHub Actions.
