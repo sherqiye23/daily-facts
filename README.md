@@ -2,12 +2,12 @@
 
 ## Today's Fact
 
-🧪 **Science**
+🦥 **Animals**
 
-Gallium is a metal that remains solid at room temperature but melts in the palm of your hand.
+Sloths take up to two weeks to digest a single meal.
 
 ---
 
-Last updated: 12 December 2026, 14:21 (Baku Time)
+Last updated: 13 December 2026, 12:18 (Baku Time)
 
 This repository updates automatically every day using GitHub Actions.
