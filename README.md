@@ -2,12 +2,12 @@
 
 ## Today's Fact
 
-🦥 **Animals**
+🔴 **Space**
 
-Sloths take up to two weeks to digest a single meal.
+Olympus Mons on Mars is the tallest volcano in the solar system, roughly three times higher than Mount Everest.
 
 ---
 
-Last updated: 13 December 2026, 12:18 (Baku Time)
+Last updated: 14 December 2026, 12:49 (Baku Time)
 
 This repository updates automatically every day using GitHub Actions.
