@@ -2,12 +2,12 @@
 
 ## Today's Fact
 
-🦎 **Animals**
+🍞 **Food**
 
-Chameleons change color primarily to regulate body temperature and communicate emotions, not for camouflage.
+Yeast makes bread dough rise by converting sugars into carbon dioxide gas bubbles.
 
 ---
 
-Last updated: 17 December 2026, 05:12 (Baku Time)
+Last updated: 18 December 2026, 03:16 (Baku Time)
 
 This repository updates automatically every day using GitHub Actions.
