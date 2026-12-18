@@ -2,12 +2,12 @@
 
 ## Today's Fact
 
-🍞 **Food**
+🦥 **Animals**
 
-Yeast makes bread dough rise by converting sugars into carbon dioxide gas bubbles.
+Sloths take up to two weeks to digest a single meal.
 
 ---
 
-Last updated: 18 December 2026, 03:16 (Baku Time)
+Last updated: 19 December 2026, 03:14 (Baku Time)
 
 This repository updates automatically every day using GitHub Actions.
