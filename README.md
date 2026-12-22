@@ -2,12 +2,12 @@
 
 ## Today's Fact
 
-🍯 **Food**
+🌲 **Nature**
 
-Honeybees must visit roughly 2 million flowers to produce one pound of honey.
+The Amazon Basin generates more than 20 percent of the planet's oxygen supply and river discharge.
 
 ---
 
-Last updated: 21 December 2026, 02:57 (Baku Time)
+Last updated: 22 December 2026, 05:55 (Baku Time)
 
 This repository updates automatically every day using GitHub Actions.
