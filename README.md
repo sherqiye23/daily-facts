@@ -2,12 +2,12 @@
 
 ## Today's Fact
 
-☕ **Food**
+📜 **History**
 
-Coffee is the second most traded commodity in the world after crude oil.
+The shortest war in recorded history was fought between Britain and Zanzibar in 1896, lasting 38 minutes.
 
 ---
 
-Last updated: 24 December 2026, 03:54 (Baku Time)
+Last updated: 25 December 2026, 03:50 (Baku Time)
 
 This repository updates automatically every day using GitHub Actions.
