@@ -2,12 +2,12 @@
 
 ## Today's Fact
 
-📜 **History**
+🎮 **Technology**
 
-The shortest war in recorded history was fought between Britain and Zanzibar in 1896, lasting 38 minutes.
+Video game graphics cards use thousands of processing cores working simultaneously to render complex scenes.
 
 ---
 
-Last updated: 25 December 2026, 03:50 (Baku Time)
+Last updated: 26 December 2026, 03:37 (Baku Time)
 
 This repository updates automatically every day using GitHub Actions.
